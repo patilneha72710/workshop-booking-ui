@@ -1,70 +1,73 @@
-# Getting Started with Create React App
+# 🎯 Workshop Booking UI/UX Enhancement
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📌 Project Overview
+This project is a redesigned version of the Workshop Booking system.  
+The goal was to improve UI/UX while keeping the core structure intact, as per the assignment requirements.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## ✨ Features
 
-### `npm start`
+### 🎨 UI/UX Improvements
+- Modern and clean user interface
+- Premium animated background
+- Improved visual hierarchy
+- Attractive workshop cards with icons
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### ⚙️ Functionality
+- Book workshops
+- Cancel bookings
+- Seat availability management
+- Prevent overbooking
+- Dynamic UI updates
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 💾 Data Persistence
+- Data stored using **localStorage**
+- Bookings remain even after page refresh
 
-### `npm test`
+### 📱 Responsive Design
+- Mobile-friendly layout
+- Cards stack properly on smaller screens
+- Improved readability across devices
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🛠️ Tech Stack
+- React.js
+- CSS (Custom advanced styling)
+- React Icons
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🧠 Reasoning (Required)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 🔹 Design Principles
+I focused on simplicity, clarity, and modern UI design. Proper spacing, typography, and color gradients were used to create a clean and engaging interface. Visual hierarchy was improved to guide users naturally.
 
-### `npm run eject`
+### 🔹 Responsiveness
+The layout was built using Flexbox and media queries. The design adapts to smaller screens by stacking components vertically and adjusting font sizes for better readability.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 🔹 Trade-offs
+To maintain performance, I avoided heavy libraries and complex animations. Instead, I used lightweight CSS animations and simple React logic to balance performance and design.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 🔹 Challenges
+Managing booking state and seat updates was challenging. I solved this using React hooks like `useState` and `useEffect`, along with localStorage for persistence.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📸 Visual Showcase
 
-## Learn More
+### 🔹 Before (Original UI)
+![Before](assets/before.jpeg)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 🔹 After (Enhanced UI)
+![After](assets/after.jpeg)
+![After](assets/after1.jpeg)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🚀 How to Run
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+npm install
+npm start

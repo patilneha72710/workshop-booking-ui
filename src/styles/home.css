@@ -1,51 +1,49 @@
-/* Global */
+/* ===== GLOBAL ===== */
 body {
   margin: 0;
   font-family: 'Segoe UI', sans-serif;
-  background: #0f172a;
-  color: white;
+  color: #fff;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
 }
 
-/* Navbar */
-.navbar {
+/* ===== MAIN CONTAINER (FIXED CENTERING) ===== */
+.home {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 15px 30px;
-  background: #020617;
+  flex-direction: column;
+  align-items: center; /* 🔥 FIX */
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  width: 100%;
+  padding: 18px 40px;
+  background: rgba(2, 6, 23, 0.8);
+  backdrop-filter: blur(10px);
   position: sticky;
   top: 0;
   z-index: 1000;
 }
 
-.logo {
+.navbar h2 {
+  margin: 0;
   color: #6366f1;
-  font-weight: bold;
 }
 
-.login-btn {
-  background: transparent;
-  border: 1px solid #6366f1;
-  color: white;
-  padding: 6px 15px;
-  border-radius: 6px;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-.login-btn:hover {
-  background: #6366f1;
-}
-
-/* Hero Section */
+/* ===== HERO SECTION ===== */
 .hero {
   text-align: center;
   padding: 80px 20px;
+  max-width: 900px;
 }
 
 .hero h1 {
   font-size: 42px;
   margin-bottom: 10px;
+  background: linear-gradient(90deg, #60a5fa, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .hero p {
@@ -53,10 +51,11 @@ body {
   font-size: 16px;
 }
 
-.cta-btn {
+/* BUTTON */
+.hero button {
   margin-top: 20px;
-  padding: 12px 25px;
-  background: #6366f1;
+  padding: 12px 30px;
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
   border: none;
   color: white;
   border-radius: 8px;
@@ -64,58 +63,84 @@ body {
   transition: 0.3s;
 }
 
-.cta-btn:hover {
-  background: #4f46e5;
+.hero button:hover {
   transform: scale(1.05);
-}
-
-/* Cards Section */
-.cards {
-  display: flex;
-  justify-content: center;
-  gap: 25px;
-  padding: 40px;
-}
-
-/* Card Design */
-.card {
-  background: linear-gradient(145deg, #1e293b, #0f172a);
-  padding: 25px;
-  border-radius: 15px;
-  width: 220px;
-  text-align: center;
-  transition: all 0.3s ease;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-}
-
-.card h3 {
-  margin-bottom: 10px;
-}
-
-.card p {
-  color: #cbd5f5;
-}
-
-/* Card Hover */
-.card:hover {
-  transform: translateY(-10px) scale(1.05);
   box-shadow: 0 10px 25px rgba(99,102,241,0.4);
 }
 
-/* Button Animation (Global) */
-button {
+/* ===== CARDS SECTION ===== */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* ===== CARD ===== */
+.card {
+  background: linear-gradient(145deg, #1e293b, #0f172a);
+  padding: 25px;
+  border-radius: 18px;
+  width: 260px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  position: relative;
+}
+
+/* ICON */
+.card .icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #6366f1;
+}
+
+/* TITLE */
+.card h3 {
+  margin-bottom: 8px;
+}
+
+/* TEXT */
+.card p {
+  color: #cbd5f5;
+  font-size: 14px;
+}
+
+/* SEATS */
+.card .seats {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+/* BUTTON */
+.card button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  color: white;
+  cursor: pointer;
   transition: 0.3s;
 }
 
-button:hover {
+.card button:hover {
   transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(99,102,241,0.4);
 }
 
-/* Responsive Design */
+/* HOVER EFFECT */
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 40px rgba(99,102,241,0.3);
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
 @media (max-width: 768px) {
-  .navbar {
-    padding: 10px 15px;
-  }
 
   .hero h1 {
     font-size: 28px;
@@ -124,9 +149,10 @@ button:hover {
   .cards {
     flex-direction: column;
     align-items: center;
+    padding: 20px;
   }
 
   .card {
-    width: 80%;
+    width: 90%;
   }
 }
